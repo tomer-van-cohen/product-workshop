@@ -1,0 +1,132 @@
+{
+  "generated_at": "2026-03-28",
+  "key_metrics": {
+    "total_users": 12000,
+    "paid_users": 1493,
+    "free_users": 10507,
+    "conversion_rate_pct": 12.4,
+    "active_subscriptions": 1198,
+    "total_mrr": 38562.00,
+    "total_generations": 73630
+  },
+  "plan_distribution": [
+    {"plan": "free", "count": 10507},
+    {"plan": "starter", "count": 686},
+    {"plan": "team", "count": 414},
+    {"plan": "pro", "count": 393}
+  ],
+  "weekly_signups": [
+    {"week": "2026-03-23", "signups": 255},
+    {"week": "2026-03-16", "signups": 349},
+    {"week": "2026-03-09", "signups": 358},
+    {"week": "2026-03-02", "signups": 349},
+    {"week": "2026-02-23", "signups": 326},
+    {"week": "2026-02-16", "signups": 354},
+    {"week": "2026-02-09", "signups": 326},
+    {"week": "2026-02-02", "signups": 330}
+  ],
+  "conversion_by_signup_source": [
+    {"source": "tiktok", "total_users": 4128, "paid_users": 160, "conv_rate_pct": 3.9},
+    {"source": "google_ads", "total_users": 2733, "paid_users": 383, "conv_rate_pct": 14.0},
+    {"source": "organic", "total_users": 1853, "paid_users": 334, "conv_rate_pct": 18.0},
+    {"source": "instagram", "total_users": 1176, "paid_users": 89, "conv_rate_pct": 7.6},
+    {"source": "linkedin", "total_users": 819, "paid_users": 295, "conv_rate_pct": 36.0},
+    {"source": "referral", "total_users": 684, "paid_users": 150, "conv_rate_pct": 21.9},
+    {"source": "product_hunt", "total_users": 607, "paid_users": 82, "conv_rate_pct": 13.5}
+  ],
+  "conversion_by_first_content_type": [
+    {"content_type": "email_copy", "users": 1717, "paid": 330, "conv_rate_pct": 19.2},
+    {"content_type": "landing_page", "users": 701, "paid": 131, "conv_rate_pct": 18.7},
+    {"content_type": "ad_copy", "users": 1575, "paid": 217, "conv_rate_pct": 13.8},
+    {"content_type": "product_description", "users": 1367, "paid": 186, "conv_rate_pct": 13.6},
+    {"content_type": "social_media", "users": 2964, "paid": 355, "conv_rate_pct": 12.0},
+    {"content_type": "blog_post", "users": 3676, "paid": 274, "conv_rate_pct": 7.5}
+  ],
+  "generations_by_content_type": [
+    {"content_type": "social_media", "count": 18414},
+    {"content_type": "blog_post", "count": 16544},
+    {"content_type": "email_copy", "count": 13881},
+    {"content_type": "ad_copy", "count": 10798},
+    {"content_type": "product_description", "count": 8550},
+    {"content_type": "landing_page", "count": 5443}
+  ],
+  "mrr_by_month": [
+    {"month": "2025-08", "mrr": 6436.00},
+    {"month": "2025-09", "mrr": 8773.00},
+    {"month": "2025-10", "mrr": 6969.00},
+    {"month": "2025-11", "mrr": 5962.00},
+    {"month": "2025-12", "mrr": 3739.00},
+    {"month": "2026-01", "mrr": 3799.00},
+    {"month": "2026-02", "mrr": 4469.00},
+    {"month": "2026-03", "mrr": 7379.00}
+  ],
+  "churn_by_plan": [
+    {"plan": "team", "total": 414, "churned": 101, "churn_rate_pct": 24.4},
+    {"plan": "pro", "total": 393, "churned": 75, "churn_rate_pct": 19.1},
+    {"plan": "starter", "total": 686, "churned": 119, "churn_rate_pct": 17.3}
+  ],
+  "cancel_reasons": [
+    {"reason": "unused", "count": 56},
+    {"reason": "not_enough_value", "count": 56},
+    {"reason": "company_downsized", "count": 49},
+    {"reason": "too_expensive", "count": 48},
+    {"reason": "switched_competitor", "count": 46},
+    {"reason": "other", "count": 40}
+  ],
+  "team_size_vs_churn": [
+    {"team_size": "1-2 members", "teams": 47, "churned": 22, "churn_rate_pct": 46.8},
+    {"team_size": "3-4 members", "teams": 53, "churned": 14, "churn_rate_pct": 26.4},
+    {"team_size": "5+ members", "teams": 21, "churned": 4, "churn_rate_pct": 19.0}
+  ],
+  "feature_engagement_vs_paid": [
+    {"event": "enable_api", "users": 30, "paid": 30, "paid_rate_pct": 100.0},
+    {"event": "connect_integration", "users": 448, "paid": 448, "paid_rate_pct": 100.0},
+    {"event": "invite_teammate", "users": 291, "paid": 291, "paid_rate_pct": 100.0},
+    {"event": "share_output", "users": 1820, "paid": 516, "paid_rate_pct": 28.4},
+    {"event": "feature_request", "users": 336, "paid": 47, "paid_rate_pct": 14.0},
+    {"event": "export_doc", "users": 3013, "paid": 380, "paid_rate_pct": 12.6},
+    {"event": "first_generation", "users": 12000, "paid": 1493, "paid_rate_pct": 12.4},
+    {"event": "support_ticket", "users": 471, "paid": 51, "paid_rate_pct": 10.8},
+    {"event": "upgrade_click", "users": 1574, "paid": 0, "paid_rate_pct": 0.0}
+  ],
+  "early_rating_vs_conversion": [
+    {"rating_bucket": "1-2 stars", "users": 213, "paid": 29, "conv_rate_pct": 13.6},
+    {"rating_bucket": "2-3 stars", "users": 1748, "paid": 338, "conv_rate_pct": 19.3},
+    {"rating_bucket": "3-4 stars", "users": 3907, "paid": 881, "conv_rate_pct": 22.5},
+    {"rating_bucket": "5 stars", "users": 3722, "paid": 218, "conv_rate_pct": 5.9}
+  ],
+  "top_countries_by_conversion": [
+    {"country": "SE", "total": 227, "paid": 35, "conv_rate_pct": 15.4},
+    {"country": "NL", "total": 355, "paid": 53, "conv_rate_pct": 14.9},
+    {"country": "KR", "total": 258, "paid": 38, "conv_rate_pct": 14.7},
+    {"country": "JP", "total": 370, "paid": 51, "conv_rate_pct": 13.8},
+    {"country": "AU", "total": 464, "paid": 63, "conv_rate_pct": 13.6},
+    {"country": "FR", "total": 468, "paid": 62, "conv_rate_pct": 13.2},
+    {"country": "DE", "total": 626, "paid": 82, "conv_rate_pct": 13.1},
+    {"country": "IL", "total": 352, "paid": 46, "conv_rate_pct": 13.1},
+    {"country": "GB", "total": 989, "paid": 130, "conv_rate_pct": 13.1},
+    {"country": "CA", "total": 625, "paid": 80, "conv_rate_pct": 12.8}
+  ],
+  "marketing_spend_summary": {
+    "total_spend": 205170,
+    "total_signups_attributed": 36697,
+    "avg_cpa": 5.59,
+    "campaigns": [
+      {"campaign": "TikTok TopView", "channel": "tiktok", "spend": 64114, "results": 16025, "cpa": 4.00},
+      {"campaign": "TikTok Spark", "channel": "tiktok", "spend": 44081, "results": 14283, "cpa": 3.09},
+      {"campaign": "IG Reels", "channel": "instagram", "spend": 22079, "results": 3179, "cpa": 6.95},
+      {"campaign": "IG Growth", "channel": "instagram", "spend": 26505, "results": 1035, "cpa": 25.61},
+      {"campaign": "LinkedIn Sponsored", "channel": "linkedin", "spend": 23260, "results": 1524, "cpa": 15.27},
+      {"campaign": "FB Conversions", "channel": "google_ads", "spend": 25131, "results": 651, "cpa": 38.60}
+    ]
+  },
+  "cross_source_effective_cost": [
+    {"channel": "linkedin", "ad_cpa": 15.27, "paid_conv_rate_pct": 36.0, "effective_cost_per_paying_customer": 42.42},
+    {"channel": "organic", "ad_cpa": null, "paid_conv_rate_pct": 18.0, "effective_cost_per_paying_customer": null},
+    {"channel": "referral", "ad_cpa": null, "paid_conv_rate_pct": 21.9, "effective_cost_per_paying_customer": null},
+    {"channel": "google_ads", "ad_cpa": 38.60, "paid_conv_rate_pct": 14.0, "effective_cost_per_paying_customer": 275.71},
+    {"channel": "instagram", "ad_cpa": 11.54, "paid_conv_rate_pct": 7.6, "effective_cost_per_paying_customer": 151.84},
+    {"channel": "tiktok", "ad_cpa": 3.58, "paid_conv_rate_pct": 3.9, "effective_cost_per_paying_customer": 91.79},
+    {"channel": "product_hunt", "ad_cpa": null, "paid_conv_rate_pct": 13.5, "effective_cost_per_paying_customer": null}
+  ]
+}
